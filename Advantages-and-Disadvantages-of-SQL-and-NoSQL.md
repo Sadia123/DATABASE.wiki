@@ -18,10 +18,11 @@ Cassandra, Hbase, Neo4j and CouchDb.
 4. Data independence
 5. Data security
 6. Data manipulation language
+
 ## Disadvantages
 1. Maturity
 2. Support
 3. Analytics and business intelligence administration
 4. Expertise
-5/ Conclusioit
+5. Conclusioit
  
