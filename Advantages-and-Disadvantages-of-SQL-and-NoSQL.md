@@ -47,3 +47,6 @@ or distributed database
 2) QSL database are table based databases whereas NoSQL databases
 are document based key-value pairs, graph databases or wide-
 -column stores.
+3)SQL database have predifind schema where as NON SQL database have dynamic schema for unstructured data.
+4)SQL database are vertically scalable whereas NON SQL database are horizontally scalable .
+5)SQL database example=MYSQL, Oracle, SQLite , NON SQL database example=MonogoDB ,Bigtable,Redis,   
